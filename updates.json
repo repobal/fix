@@ -49,6 +49,7 @@
             "pelisplushdnz", 
             "plushd", 
             "repelis28", 
+            "repelishd", 
             "retroflix", 
             "seriesbiblicas", 
             "seriesdonghua", 
@@ -57,6 +58,8 @@
             "sigloxx", 
             "sololatino", 
             "tiodonghua", 
+            "todocineclasico", 
+            "tubepelis", 
             "tvseries", 
             "ultrapelis", 
             "verpelis", 
@@ -97,6 +100,7 @@
             "mediafire", 
             "megaup", 
             "nupload", 
+            "supervideo", 
             "various", 
             "vidmoly", 
             "vidsrc", 
@@ -105,6 +109,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 6, 
-    "hash": "5991933c9c839b771a4edc1cc7d17f70"
+    "fix_version": 7, 
+    "hash": "dada8786989c74c8974eb5a439003834"
 }
