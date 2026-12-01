@@ -10,6 +10,7 @@
             "animeonline", 
             "animeyt", 
             "areshd", 
+            "beeg", 
             "cinecalidad", 
             "cinecalidadla", 
             "cinecalidadlol", 
@@ -48,6 +49,8 @@
             "pelisgratishd", 
             "pelisplushdnz", 
             "plushd", 
+            "pornhub", 
+            "redtube", 
             "repelis28", 
             "repelishd", 
             "retroflix", 
@@ -64,6 +67,8 @@
             "ultrapelis", 
             "verpelis", 
             "vision", 
+            "watchpornfree", 
+            "yespornplease", 
             "youtubedocs", 
             "zonahindi", 
             "zoowomaniacos"
@@ -109,6 +114,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 7, 
-    "hash": "dada8786989c74c8974eb5a439003834"
+    "fix_version": 8, 
+    "hash": "c7f5032c8fead15caf0850392429349a"
 }
