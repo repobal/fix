@@ -6,6 +6,7 @@
             "animeav1", 
             "animeclub", 
             "animeflvone", 
+            "animejara", 
             "animejl", 
             "animeonline", 
             "animeyt", 
@@ -114,6 +115,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 8, 
-    "hash": "c7f5032c8fead15caf0850392429349a"
+    "fix_version": 9, 
+    "hash": "31c49a95f46d02e9d1e53883385de9ab"
 }
