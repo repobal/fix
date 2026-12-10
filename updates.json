@@ -1,4 +1,21 @@
 {
     "addon_version": "4.0.35", 
-    "hash": "ae5784c86e2a697caadde00e07039f3e"
+    "files": {
+        "lib": [
+            "serverpls"
+        ], 
+        "modules": [
+            "actions", 
+            "tmdblists"
+        ], 
+        "platformcode": [
+            "platformtools"
+        ], 
+        "root dir": [
+            "dominios", 
+            "version"
+        ]
+    }, 
+    "fix_version": 1, 
+    "hash": "38e49091780519824bac430f6121264e"
 }
