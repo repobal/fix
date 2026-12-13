@@ -1,21 +1,50 @@
 {
     "addon_version": "4.0.35", 
     "files": {
+        "channels": [
+            "hdcinema", 
+            "megaserie", 
+            "pelisflix", 
+            "pelisplushdlat", 
+            "vision"
+        ], 
+        "core": [
+            "httptools", 
+            "requeststools", 
+            "servertools"
+        ], 
         "lib": [
             "serverpls"
         ], 
         "modules": [
             "actions", 
+            "generos", 
+            "groups", 
+            "helper", 
+            "mainmenu", 
+            "novelty", 
+            "submnuctext", 
+            "submnuteam", 
             "tmdblists"
         ], 
         "platformcode": [
             "platformtools"
         ], 
+        "resources": [
+            "settings"
+        ], 
         "root dir": [
             "dominios", 
             "version"
+        ], 
+        "servers": [
+            "nupload", 
+            "supervideo", 
+            "various", 
+            "voe", 
+            "zures"
         ]
     }, 
-    "fix_version": 1, 
-    "hash": "38e49091780519824bac430f6121264e"
+    "fix_version": 2, 
+    "hash": "c21fe0fb5e6f21b7bd36b622bda99a69"
 }
