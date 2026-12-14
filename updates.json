@@ -2,16 +2,59 @@
     "addon_version": "4.0.35", 
     "files": {
         "channels": [
+            "allpeliculasse", 
+            "cinecalidad", 
+            "cinecalidadla", 
+            "cinecalidadlol", 
+            "cinecalidadrs", 
+            "cinemitas", 
+            "cuevana2", 
+            "cuevana3pro", 
+            "cuevanamx", 
+            "cuevanavip", 
+            "divxtotal", 
+            "dontorrents", 
+            "doramasflix", 
+            "doramasflixin", 
+            "doramasflixio", 
+            "doramasmp4cyou", 
+            "doramasorg", 
+            "doramasyt", 
+            "doramedplaylat", 
+            "elitetorrent", 
+            "elitetorrentnz", 
+            "entrepeliculasyseries", 
+            "estrenoscinesaa", 
+            "flizzmovies", 
+            "gatotv", 
+            "grantorrent", 
             "hdcinema", 
+            "jkanime", 
+            "lamovie", 
+            "latanime", 
             "megaserie", 
+            "mejortorrentapp", 
+            "mitorrent", 
+            "pasateatorrent", 
             "pelisflix", 
+            "pelispanda", 
             "pelisplushdlat", 
-            "vision"
+            "retroflix", 
+            "retrotv", 
+            "seriesgato", 
+            "seriesmetron", 
+            "seriespapayato", 
+            "subtorrents", 
+            "veranime", 
+            "verpelis", 
+            "vision", 
+            "vivatorrents"
         ], 
         "core": [
             "httptools", 
             "requeststools", 
-            "servertools"
+            "servertools", 
+            "tmdb"
         ], 
         "lib": [
             "serverpls"
@@ -38,6 +81,7 @@
             "version"
         ], 
         "servers": [
+            "mp4upload", 
             "nupload", 
             "supervideo", 
             "various", 
@@ -45,6 +89,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 2, 
-    "hash": "c21fe0fb5e6f21b7bd36b622bda99a69"
+    "fix_version": 4, 
+    "hash": "b786183b36a5e018a0b7bca65f17babd"
 }
