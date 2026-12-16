@@ -29,6 +29,7 @@
             "gatotv", 
             "grantorrent", 
             "hdcinema", 
+            "hdfull", 
             "jkanime", 
             "lamovie", 
             "latanime", 
@@ -36,9 +37,11 @@
             "mejortorrentapp", 
             "mitorrent", 
             "pasateatorrent", 
+            "peliculasflix", 
             "pelisflix", 
             "pelispanda", 
             "pelisplushdlat", 
+            "repelishd", 
             "retroflix", 
             "retrotv", 
             "seriesgato", 
@@ -66,6 +69,7 @@
             "helper", 
             "mainmenu", 
             "novelty", 
+            "search", 
             "submnuctext", 
             "submnuteam", 
             "tmdblists"
@@ -89,6 +93,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 4, 
-    "hash": "b786183b36a5e018a0b7bca65f17babd"
+    "fix_version": 5, 
+    "hash": "c810926d20e6f967d7ab1ab7e6f4b23c"
 }
