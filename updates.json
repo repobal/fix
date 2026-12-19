@@ -3,6 +3,7 @@
     "files": {
         "channels": [
             "allpeliculasse", 
+            "areshd", 
             "cinecalidad", 
             "cinecalidadla", 
             "cinecalidadlol", 
@@ -27,6 +28,7 @@
             "estrenoscinesaa", 
             "flizzmovies", 
             "gatotv", 
+            "genteclic", 
             "grantorrent", 
             "hdcinema", 
             "hdfull", 
@@ -51,13 +53,16 @@
             "veranime", 
             "verpelis", 
             "vision", 
-            "vivatorrents"
+            "vivatorrents", 
+            "zonahindi"
         ], 
         "core": [
             "httptools", 
+            "item", 
             "requeststools", 
             "servertools", 
-            "tmdb"
+            "tmdb", 
+            "trackingtools"
         ], 
         "lib": [
             "serverpls"
@@ -72,7 +77,8 @@
             "search", 
             "submnuctext", 
             "submnuteam", 
-            "tmdblists"
+            "tmdblists", 
+            "tracking"
         ], 
         "platformcode": [
             "platformtools"
@@ -93,6 +99,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 5, 
-    "hash": "c810926d20e6f967d7ab1ab7e6f4b23c"
+    "fix_version": 6, 
+    "hash": "0e8e43e92b2dbe9b7feaf663e4e85c20"
 }
