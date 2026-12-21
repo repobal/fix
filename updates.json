@@ -8,6 +8,7 @@
             "cinecalidadla", 
             "cinecalidadlol", 
             "cinecalidadrs", 
+            "cinehdplus", 
             "cinemitas", 
             "cuevana2", 
             "cuevana3pro", 
@@ -99,6 +100,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 6, 
-    "hash": "0e8e43e92b2dbe9b7feaf663e4e85c20"
+    "fix_version": 7, 
+    "hash": "b7453831446cf57dc275a4f6290046a4"
 }
