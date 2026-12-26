@@ -4,12 +4,15 @@
         "channels": [
             "allpeliculasse", 
             "areshd", 
+            "bloghorror", 
             "cinecalidad", 
             "cinecalidadla", 
             "cinecalidadlol", 
             "cinecalidadrs", 
             "cinehdplus", 
+            "cinema", 
             "cinemitas", 
+            "cineplay", 
             "cuevana2", 
             "cuevana3pro", 
             "cuevanamx", 
@@ -30,6 +33,7 @@
             "flizzmovies", 
             "gatotv", 
             "genteclic", 
+            "gnulatv", 
             "grantorrent", 
             "hdcinema", 
             "hdfull", 
@@ -39,8 +43,10 @@
             "megaserie", 
             "mejortorrentapp", 
             "mitorrent", 
+            "pandramaio", 
             "pasateatorrent", 
             "peliculasflix", 
+            "peliculasonline", 
             "pelisflix", 
             "pelispanda", 
             "pelisplushdlat", 
@@ -50,7 +56,10 @@
             "seriesgato", 
             "seriesmetron", 
             "seriespapayato", 
+            "seriesretro", 
             "subtorrents", 
+            "tubeonline", 
+            "vanime", 
             "veranime", 
             "verpelis", 
             "vision", 
@@ -92,14 +101,17 @@
             "version"
         ], 
         "servers": [
+            "kinoger", 
+            "mixdrop", 
             "mp4upload", 
             "nupload", 
             "supervideo", 
             "various", 
+            "videoapp", 
             "voe", 
             "zures"
         ]
     }, 
-    "fix_version": 7, 
-    "hash": "b7453831446cf57dc275a4f6290046a4"
+    "fix_version": 8, 
+    "hash": "f4699bfaefa0d9e6b3996dee01cd95bf"
 }
