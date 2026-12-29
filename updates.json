@@ -2,6 +2,7 @@
     "addon_version": "4.0.35", 
     "files": {
         "channels": [
+            "absoluporn", 
             "allpeliculasse", 
             "areshd", 
             "bloghorror", 
@@ -12,6 +13,7 @@
             "cinehdplus", 
             "cinema", 
             "cinemitas", 
+            "cinemundo", 
             "cineplay", 
             "cuevana2", 
             "cuevana3pro", 
@@ -41,6 +43,7 @@
             "lamovie", 
             "latanime", 
             "megaserie", 
+            "megatube", 
             "mejortorrentapp", 
             "mitorrent", 
             "pandramaio", 
@@ -57,13 +60,17 @@
             "seriesmetron", 
             "seriespapayato", 
             "seriesretro", 
+            "srnovelas", 
             "subtorrents", 
+            "tiodonghua", 
             "tubeonline", 
+            "tubepelis", 
             "vanime", 
             "veranime", 
             "verpelis", 
             "vision", 
             "vivatorrents", 
+            "watchpornfree", 
             "zonahindi"
         ], 
         "core": [
@@ -87,6 +94,7 @@
             "search", 
             "submnuctext", 
             "submnuteam", 
+            "tester", 
             "tmdblists", 
             "tracking"
         ], 
@@ -112,6 +120,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 8, 
-    "hash": "f4699bfaefa0d9e6b3996dee01cd95bf"
+    "fix_version": 9, 
+    "hash": "c94bcf8f78019a54c3b425a0ed3c27e1"
 }
