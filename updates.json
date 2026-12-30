@@ -39,6 +39,7 @@
             "grantorrent", 
             "hdcinema", 
             "hdfull", 
+            "homecine", 
             "jkanime", 
             "lamovie", 
             "latanime", 
@@ -71,6 +72,7 @@
             "vision", 
             "vivatorrents", 
             "watchpornfree", 
+            "ytsoficial", 
             "zonahindi"
         ], 
         "core": [
@@ -120,6 +122,6 @@
             "zures"
         ]
     }, 
-    "fix_version": 9, 
-    "hash": "c94bcf8f78019a54c3b425a0ed3c27e1"
+    "fix_version": 10, 
+    "hash": "dc786d5b1f34ae045fe03081d637fb4a"
 }
